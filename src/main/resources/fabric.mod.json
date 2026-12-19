@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "rodmod",
+  "version": "${version}",
+  "name": "Rod Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.rodmod.RodMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
